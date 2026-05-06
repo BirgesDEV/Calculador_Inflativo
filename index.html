@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calculadora de Inflación — v0.0.8-Alpha</title>
+  <title>Calculadora de Inflación — v0.0.9-Alpha</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
   <style>
@@ -211,7 +211,7 @@
           <option value="pt-BR">Português BR</option>
         </select>
       </div>
-      <div class="version">v0.0.8-Alpha</div>
+      <div class="version">v0.0.9-Alpha</div>
     </div>
   </header>
 
@@ -302,12 +302,12 @@
       <div class="help" style="text-align:center" data-i18n="shortcut">Atajo: Ctrl + Enter</div>
 
       <div class="actions" style="margin-top:16px; border-top:1px solid var(--border); padding-top:12px">
-        <button id="btnOpenBasket" class="btn btn-sec btn-sm" data-i18n="basketBtn">🧺 Cesta Personalizada</button>
-        <button id="btnShare" class="btn btn-sec btn-sm" data-i18n="shareBtn">🔗 Copiar Link</button>
-        <button id="btnShowCover" class="btn btn-sec btn-sm" disabled data-i18n="coverBtn">📄 Ver Portada</button>
+        <button id="btnOpenBasket" class="btn btn-sec btn-sm" data-i18n="basketBtn">Cesta Personalizada</button>
+        <button id="btnShare" class="btn btn-sec btn-sm" data-i18n="shareBtn">Copiar Link</button>
+        <button id="btnShowCover" class="btn btn-sec btn-sm" disabled data-i18n="coverBtn">Ver Portada</button>
       <!-- Nuevos botones para guardar y abrir escenarios -->
-      <button id="btnSaveScenario" class="btn btn-sec btn-sm" data-i18n="saveScenarioBtn">💾 Guardar Escenario</button>
-      <button id="btnOpenScenarios" class="btn btn-sec btn-sm" data-i18n="scenariosBtn">📁 Escenarios</button>
+      <button id="btnSaveScenario" class="btn btn-sec btn-sm" data-i18n="saveScenarioBtn">Guardar Escenario</button>
+      <button id="btnOpenScenarios" class="btn btn-sec btn-sm" data-i18n="scenariosBtn">Escenarios</button>
       </div>
     </section>
 
@@ -366,7 +366,7 @@
   </main>
 
   <dialog id="basketDialog">
-    <h3 data-i18n="basketTitle">🧺 Cesta de Inflación Ponderada</h3>
+    <h3 data-i18n="basketTitle">Cesta de Inflación Ponderada</h3>
     <p class="help" data-i18n="basketHelp">Define categorías y sus pesos. La suma debe ser 100%.</p>
     <table class="basket-table">
       <thead><tr><th data-i18n="category">Categoría</th><th width="70" data-i18n="weightPct">Peso %</th><th width="70" data-i18n="inflPct">Infl. %</th><th></th></tr></thead>
@@ -389,7 +389,7 @@
 
   <!-- Dialogo para gestionar escenarios guardados -->
   <dialog id="scenariosDialog">
-    <h3 data-i18n="savedScenariosTitle">📁 Escenarios Guardados</h3>
+    <h3 data-i18n="savedScenariosTitle">Escenarios Guardados</h3>
     <p class="help" data-i18n="savedScenariosHelp">Selecciona un escenario para cargar o eliminar.</p>
     <div id="scenariosList"></div>
     <div class="actions" style="justify-content:flex-end; margin-top: 12px">
